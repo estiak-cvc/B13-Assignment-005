@@ -1,0 +1,42 @@
+[
+{
+"id":1,
+"title":"Login button not working",
+"description":"Users unable to login",
+"status":"open",
+"author":"John",
+"priority":"High",
+"label":"Bug",
+"createdAt":"2026-03-01"
+},
+{
+"id":2,
+"title":"Navbar misalignment",
+"description":"UI issue on navbar",
+"status":"closed",
+"author":"Sara",
+"priority":"Low",
+"label":"UI",
+"createdAt":"2026-02-28"
+},
+{
+"id":3,
+"title":"Search feature required",
+"description":"Implement search",
+"status":"open",
+"author":"Alex",
+"priority":"Medium",
+"label":"Feature",
+"createdAt":"2026-02-22"
+},
+{
+"id":4,
+"title":"Mobile responsive issue",
+"description":"Improve mobile layout",
+"status":"closed",
+"author":"David",
+"priority":"Medium",
+"label":"Enhancement",
+"createdAt":"2026-02-18"
+}
+]

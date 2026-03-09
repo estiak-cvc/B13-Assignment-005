@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Issue Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <img src="./assets/github-logo.png" alt="">
+        <h1><strong>GitHub Issues Tracker</strong></h1>
+
+        <div class="search">
+
+            <input type="text" id="searchInput" placeholder="Search issues">
+
+            <button onclick="searchIssues()">Search</button>
+
+        </div>
+
+    </nav>
+
+    <section class="tabs">
+
+        <button class="tab active" onclick="changeTab('all')" id="allTab">All</button>
+
+        <button class="tab" onclick="changeTab('open')" id="openTab">Open</button>
+
+        <button class="tab" onclick="changeTab('closed')" id="closedTab">Closed</button>
+
+    </section>
+
+    <div id="spinner" class="spinner"></div>
+
+    <section id="issuesGrid" class="grid"></section>
+
+    <div id="modalContainer"></div>
+
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+
+</html>
